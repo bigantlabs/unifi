@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>Unifi</Name>
-  <Repository>ghcr.io/bigantlabs/unifi:10.4.57</Repository>
+  <Repository>ghcr.io/bigantlabs/unifi:10.6.111</Repository>
   <Registry>https://github.com/bigantlabs/unifi</Registry>
   <Network>host</Network>
   <MyIP/>
